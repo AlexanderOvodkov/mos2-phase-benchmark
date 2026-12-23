@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+results/
+local/
+*.ckpt
+*.pt
+*.pth
+*.model
+*POTCAR*
+*CONTCAR*
+*OUTCAR*
