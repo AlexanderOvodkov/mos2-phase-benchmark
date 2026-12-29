@@ -1,6 +1,6 @@
 # MoS₂ phase stability under pressure
 
-**Does a lower error in relative enthalpy mean a model picks the right phase more often?**
+**Does a lower error in relative enthalpy mean a model chooses the right phase more often?**
 
 I compared 11 machine learning interatomic potentials (MLIPs) against density functional theory (DFT) on 87 fixed geometries. At each of 29 pressures from 0 to 100 GPa, each model chose the lowest-enthalpy structure among three candidates.
 
