@@ -46,7 +46,7 @@ Each potential evaluates a single point on each DFT-relaxed cell. For a cell wit
 Each sampled pressure gets equal weight. The denser sampling from 10 to 20 GPa therefore contributes more per GPa. The three names are dataset labels. The calculation does not establish exact transition pressures, finite-temperature stability or the lowest phase beyond these three candidates.
 
 
-PET-OAM-XL then agrees at **23/27** points and MatterSim-1M at **14/27**. The 1 meV/atom cutoff is a sensitivity check. It does not estimate DFT uncertainty.
+PET-OAM-XL then agrees at **23/27** points and MatterSim-1M at **14/27**.
 
 ## Code and data
 
