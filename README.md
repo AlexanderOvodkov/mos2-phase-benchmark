@@ -45,13 +45,6 @@ Each potential evaluates a single point on each DFT-relaxed cell. For a cell wit
 
 Each sampled pressure gets equal weight. The denser sampling from 10 to 20 GPa therefore contributes more per GPa. The three names are dataset labels. The calculation does not establish exact transition pressures, finite-temperature stability or the lowest phase beyond these three candidates.
 
-### Sensitivity to small DFT gaps
-
-At 0 and 30 GPa, the two lowest DFT enthalpies differ by less than 1 meV/atom. To exclude both points from both scores, run
-
-```bash
-python3 benchmark.py data/relative_enthalpies.tsv --min-gap 1 --out results/gap1
-```
 
 PET-OAM-XL then agrees at **23/27** points and MatterSim-1M at **14/27**. The 1 meV/atom cutoff is a sensitivity check. It does not estimate DFT uncertainty.
 
