@@ -55,4 +55,3 @@ PET-OAM-XL then agrees at **23/27** points and MatterSim-1M at **14/27**.
 - [Data notes](data/README.md) document units, numerical ties and the limits of reproducibility.
 - [Tests](tests) cover pressure matching, enthalpy normalization, ties and the reported results. Two optional checks require ASE.
 
-The results come from my undergraduate research at the Moscow Institute of Physics and Technology.
