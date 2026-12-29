@@ -36,17 +36,7 @@ These are per-atom enthalpy differences relative to 2H, in meV/atom. The lowest 
 
 Both models place 3R below 2H. Only PET-OAM-XL also puts 3R below the third candidate. That distinction is easy to miss if we look at just one energy difference.
 
-## How the scores work
 
-Each potential evaluates a single point on each DFT-relaxed cell. For a cell with energy $E$, volume $V$ and $N$ atoms at external pressure $P$, the per-atom enthalpy is $h=(E+PV)/N$. I subtract the 2H value separately for each model and for DFT at the same pressure.
-
-- **Minimum agreement** counts pressures where the predicted lowest-enthalpy label matches DFT. The other two labels can appear in either order.
-- **Mean absolute error (MAE)** averages the absolute errors of the 3R and 3H_b differences over 29 pressures. The 58 terms exclude the identically zero 2H reference.
-
-Each sampled pressure gets equal weight. The denser sampling from 10 to 20 GPa therefore contributes more per GPa. The three names are dataset labels. The calculation does not establish exact transition pressures, finite-temperature stability or the lowest phase beyond these three candidates.
-
-
-PET-OAM-XL then agrees at **23/27** points and MatterSim-1M at **14/27**.
 
 ## Code and data
 
