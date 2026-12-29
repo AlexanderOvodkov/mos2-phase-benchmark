@@ -2,7 +2,7 @@
 
 **Does a lower error in relative enthalpy mean a model chooses the right phase more often?**
 
-I compared 11 machine learning interatomic potentials (MLIPs) against density functional theory (DFT) on 87 fixed geometries. At each of 29 pressures from 0 to 100 GPa, each model chose the lowest-enthalpy structure among three candidates.
+I compared 11 machine learning interatomic potentials (MLIPs) against density functional theory (DFT) on 87 fixed geometries. I choose 3 most stable phases of MoS2 and made DFT relaxations for them from 0 GPa up to 100GPa. After that I counted enthalpy by different MLIPs to understand which of them is the best for my task.
 
 **PET-OAM-XL matched the DFT minimum at 24 of 29 pressures.** MatterSim-1M had the smallest mean absolute error in relative enthalpy, 12.87 meV/atom, but selected the same structure at every pressure. That choice agreed with DFT at 14 of 29 pressures.
 
