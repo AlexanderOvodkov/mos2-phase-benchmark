@@ -19,9 +19,9 @@ def draw():
     choices = {(r["model"], r["pressure_GPa"]): r["model_min"] for r in comparisons}
     choices.update({("DFT", r["pressure_GPa"]): r["dft_min"] for r in comparisons})
 
-    fig, ax = plt.subplots(figsize=(13.2, 6.65))
+    fig, ax = plt.subplots(figsize=(13.2, 6.1))
     fig.subplots_adjust(left=0, right=1, top=1, bottom=0)
-    ax.set(xlim=(-8.0, 38.7), ylim=(-2.1, 15.6))
+    ax.set(xlim=(-8.0, 38.7), ylim=(-0.63609, 15.6))
     ax.axis("off")
 
     def label(x, y, text, size=11, weight="normal", color=INK, align="left"):
@@ -57,10 +57,7 @@ def draw():
                                   (36, f"{row['mae_meV_atom']:.2f}", best_mae)]:
                 label(x, y, text, 11, "bold" if best else "normal",
                       "#086b70" if best else INK, "center")
-    ax.hlines([10.82, -0.46], -7.3, 37.75, colors="#c6d2dc", linewidth=1)
-    label(-7.3, -1.26,
-          "One column per sampled pressure. Spacing is categorical. MAE uses both enthalpy differences relative to 2H.",
-          10.6, color=MUTED)
+    ax.hlines(10.82, -7.3, 37.75, colors="#c6d2dc", linewidth=1)
     output = ROOT / "figures" / "phase_choices.png"
     output.parent.mkdir(exist_ok=True)
     fig.savefig(output, dpi=160, facecolor="white")
